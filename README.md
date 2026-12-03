@@ -7,7 +7,7 @@ da igreja. É um puzzle tático: sem sorte, todo dano é fixo e mostrado antes d
 Feito com Phaser 3 + TypeScript + Vite. Toda a arte (hexes isométricos 2.5D, árvores, igreja,
 unidades "chunky") é gerada por código; os sons são sintetizados com Web Audio.
 
-**GitHub Pages:** https://dunkelhai.github.io/sete-povos/
+**GitHub Pages:** https://tcherex.github.io/sete-povos/
 
 ## Como jogar
 
@@ -175,3 +175,18 @@ src/
 - Bônus de defesa na mata e altura do muro como vantagem para o arqueiro.
 - Música ambiente leve e mais variações de som.
 - Tela de tutorial interativo no primeiro turno.
+
+## Licença
+
+Este jogo é aberto para estudar, jogar e modificar, **mas não para lucrar com ele**.
+
+| O quê | Licença | Pode | Não pode |
+|---|---|---|---|
+| **Código** (`src/`, configs) | [PolyForm Noncommercial 1.0.0](LICENSE.md) | estudar, modificar, usar em aula, em projetos pessoais e de pesquisa | vender, usar em produto ou serviço pago |
+| **Arte, som, música, personagens e textos** | [CC BY-NC-ND 4.0](LICENSE-ASSETS.txt) | compartilhar como está, com crédito | uso comercial, versões modificadas |
+| **Nome e logo Tchê-Rex** | Todos os direitos reservados | citar o estúdio | usar como marca sua |
+
+Até o commit `d231299` este projeto era distribuído sob a licença MIT; cópias obtidas até ali continuam valendo sob ela.
+
+Quer usar algo comercialmente? Fale com [@dunkelhai](https://github.com/dunkelhai).
+Contribuições seguem os [termos de contribuição](https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md#termos-de-contribuição-importante).
