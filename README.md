@@ -7,7 +7,7 @@ da igreja. É um puzzle tático: sem sorte, todo dano é fixo e mostrado antes d
 Feito com Phaser 3 + TypeScript + Vite. Toda a arte (hexes isométricos 2.5D, árvores, igreja,
 unidades "chunky") é gerada por código; os sons são sintetizados com Web Audio.
 
-**GitHub Pages:** https://tcherex.github.io/sete-povos/
+**GitHub Pages:** https://tcherex.com/sete-povos/
 
 ## Como jogar
 
